@@ -6,4 +6,4 @@
 ---"completed for now"
 
 3) Handwritten numbers recognition on mnist data 
----"traning completed and plotted traning and validation accuracy and loss to see over/underfitting "
+---"traning completed with 97% traning accuracy and 96% accuracy on unseen test data :) "
